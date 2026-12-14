@@ -1,0 +1,19 @@
+{
+  "skills": [
+    "brainstorming", "diagnosing-superpowers", "dispatching-parallel-agents",
+    "executing-plans", "finishing-a-development-branch", "receiving-code-review",
+    "requesting-code-review", "subagent-driven-development", "systematic-debugging",
+    "test-driven-development", "using-git-worktrees", "using-superpowers",
+    "verification-before-completion", "writing-plans", "writing-skills"
+  ],
+  "prompts": [
+    "ambiguity-clarity", "basic-prompt-structures", "constrained-guided-generation",
+    "cot-prompting", "ethical-prompt-engineering", "evaluating-prompt-effectiveness",
+    "few-shot-learning", "instruction-engineering-notebook", "intro-prompt-engineering-lesson",
+    "multilingual-prompting", "negative-prompting", "prompt-chaining-sequencing",
+    "prompt-formatting-structure", "prompt-length-complexity-management",
+    "prompt-optimization-techniques", "prompt-security-and-safety",
+    "prompt-templates-variables-jinja2", "role-prompting", "self-consistency",
+    "specific-task-prompts", "task-decomposition-prompts", "zero-shot-prompting"
+  ]
+}
